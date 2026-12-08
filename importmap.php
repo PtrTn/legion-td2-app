@@ -15,10 +15,13 @@
  */
 return [
     'app' => [
-        'path' => 'app.js',
-        'preload' => true,
+        'path' => './assets/app.js',
+        'entrypoint' => true,
     ],
     'bootstrap' => [
-        'url' => 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/+esm',
+        'version' => '5.3.1',
+    ],
+    '@popperjs/core' => [
+        'version' => '2.11.8',
     ],
 ];
