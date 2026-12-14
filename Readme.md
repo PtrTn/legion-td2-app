@@ -27,8 +27,8 @@ To find out why certain units counter others, you can click 'Why?' to see their 
 ![Mercenary advice screen](docs/images/mercenary-advice.png)
 
 ## Commands
-This app contains multiple commands used for refreshing item information, images, prices and price history.
-Item data is loaded from the [oldschool wiki](https://oldschool.runescape.wiki/)
+This app contains a commands used for refreshing wave units, fighters, mercenaries and their attack and defense types.
+Item data is loaded from the [Legion TD2 API](https://swagger.legiontd2.com/)
 
 ```shell
 # Downloads game unit and waves data from the official Legion TD2 Api
