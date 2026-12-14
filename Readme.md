@@ -26,10 +26,6 @@ To find out why certain units counter others, you can click 'Why?' to see their 
 
 ![Mercenary advice screen](docs/images/mercenary-advice.png)
 
-# Usage
-Open the [fighter selection screen](http://127.0.0.1:8000) and select the fighters available to you.
-Then you can either lookup the best fighters for you to utilize against each wave or find the best mercenaries to send during a specific wave.
-
 ## Commands
 This app contains multiple commands used for refreshing item information, images, prices and price history.
 Item data is loaded from the [oldschool wiki](https://oldschool.runescape.wiki/)
@@ -43,10 +39,10 @@ bin/console app:download-game-data
 - Php 8.1 (or higher)
 - Composer
 - Legion TD2 API Key (available through [API portal](https://developer.legiontd2.com/))
+- A webserver (for example [Symfony CLI](https://symfony.com/doc/current/setup/symfony_cli.html))
 
 # Installation
 To run the project yourself, follow these steps
-
 
 1. Clone (your fork of) the github repo
 ```shell
